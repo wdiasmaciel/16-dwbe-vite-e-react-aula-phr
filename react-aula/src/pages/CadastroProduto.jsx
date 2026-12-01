@@ -35,7 +35,7 @@ export default function CadastroProduto() {
         */
         novoProduto.imagem = `https://picsum.photos/seed/${Math.random().toString(36).slice(2)}/400/300`;
 
-        setProdutos(produtosAtuais => [...produtosAtuais, novoProduto]);
+        setProdutos(produtosAtuais => [novoProduto, ...produtosAtuais ]);
 
         // Voltar para a página de produtos:
         navigate('/produtos');
