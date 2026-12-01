@@ -1,8 +1,12 @@
+import { useContext } from "react";
+import { ProdutoContext } from "../context/ProdutoContext";
+
 import { useNavigate } from 'react-router-dom';
-import produtos from '../db/produtos';
 import '../styles/estilo.css';
 
 export default function CadastroProduto() {
+    const { produtos, setProdutos } = useContext(ProdutoContext);
+
     const navigate = useNavigate();
 
     function cadastrarProduto(event) {
@@ -17,7 +21,7 @@ export default function CadastroProduto() {
             categoria: dados.get('categoria').trim(),
             imagem: dados.get('imagem').trim()
         };
-        
+
         /* Gerar imagens aleatórias:
          * Math.random() retorna um número entre 0 e 1. 
          * O método .toString(36) o representa na base 36,
@@ -31,7 +35,7 @@ export default function CadastroProduto() {
         */
         novoProduto.imagem = `https://picsum.photos/seed/${Math.random().toString(36).slice(2)}/400/300`;
 
-        produtos.push(novoProduto);
+        setProdutos(produtosAtuais => [...produtosAtuais, novoProduto]);
 
         // Voltar para a página de produtos:
         navigate('/produtos');

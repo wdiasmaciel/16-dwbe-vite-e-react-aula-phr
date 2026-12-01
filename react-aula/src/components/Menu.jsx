@@ -18,14 +18,6 @@ export default function menu() {
                 Novo Produto
             </Link>
 
-            <Link className='botao' to="/pessoas">
-                Pessoas
-            </Link>
-
-            <Link className='botao' to="/login">
-                Login
-            </Link>
-
         </nav>
 
     );

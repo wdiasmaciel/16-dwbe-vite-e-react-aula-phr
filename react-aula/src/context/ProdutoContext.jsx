@@ -2,7 +2,7 @@ import { createContext, useState } from "react";
 
 export const ProdutoContext = createContext();
 
-export function ProdutoProvider({ children }) {
+export default function ProdutoProvider({ children }) {
 
     const [produtos, setProdutos] = useState([]);
 

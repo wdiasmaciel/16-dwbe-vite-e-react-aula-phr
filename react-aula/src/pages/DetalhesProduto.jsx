@@ -1,7 +1,10 @@
+import { useContext } from "react";
+import { ProdutoContext } from "../context/ProdutoContext";
+
 import { Link, useParams } from 'react-router-dom';
-import produtos from '../db/produtos';
 
 export default function DetalhesProduto() {
+    const { produtos } = useContext(ProdutoContext);
     const { id } = useParams();
     const produto = produtos.find(item => item.id === Number(id));
 
