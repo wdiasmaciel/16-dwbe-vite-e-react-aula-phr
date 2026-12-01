@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route, } from 'react-router-dom';
+import AuthProvider from './context/AuthContext';
 import ProdutoProvider from './context/ProdutoContext';
 import Menu from './components/Menu';
 import Home from './pages/Home';
@@ -13,39 +14,43 @@ function App() {
     <>
       <h1>Prática 16</h1>
 
-      <ProdutoProvider>
+      <AuthProvider>
 
-        <BrowserRouter>
+        <ProdutoProvider>
 
-          <Menu />
+          <BrowserRouter>
 
-          <Routes>
+            <Menu />
 
-            <Route
-              path="/"
-              element={<Home />}
-            />
+            <Routes>
 
-            <Route
-              path="/produtos"
-              element={<Produto />}
-            />
+              <Route
+                path="/"
+                element={<Home />}
+              />
 
-            <Route
-              path="/produtos/novo"
-              element={<CadastroProduto />}
-            />
+              <Route
+                path="/produtos"
+                element={<Produto />}
+              />
 
-            <Route
-              path="/produtos/:id"
-              element={<DetalhesProduto />}
-            />
+              <Route
+                path="/produtos/novo"
+                element={<CadastroProduto />}
+              />
 
-          </Routes>
+              <Route
+                path="/produtos/:id"
+                element={<DetalhesProduto />}
+              />
 
-        </BrowserRouter>
+            </Routes>
 
-      </ProdutoProvider>
+          </BrowserRouter>
+
+        </ProdutoProvider>
+
+      </AuthProvider>
     </>
   )
 }
