@@ -1,17 +1,17 @@
 import { useContext } from 'react';
 import { Link } from 'react-router-dom'
-import { PessoaContext } from '../context/PessoaContext';
+import { AuthContext } from '../context/AuthContext';
 import '../App.css'
 
 export default function Menu() {
-    const { pessoa } = useContext(PessoaContext);
+    const { usuario } = useContext(AuthContext);
 
     return (
 
         <nav>
-            {pessoa && (
+            {usuario && (
                 <span className="usuario-logado">
-                    Pessoa logada: {pessoa.nome}
+                    Pessoa logada: {usuario.nome}
                 </span>
             )}
 

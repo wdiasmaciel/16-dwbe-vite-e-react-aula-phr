@@ -4,7 +4,7 @@ export const AuthContext = createContext();
 
 export default function AuthProvider({children}){
 
-    const [usuario,setUsuario] = useState(null);
+    const [usuario, setUsuario] = useState(null);
 
     return(
 

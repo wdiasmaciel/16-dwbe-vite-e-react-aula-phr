@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, } from 'react-router-dom';
+import AuthProvider from './context/AuthContext';
 import ProdutoProvider from './context/ProdutoContext';
-import PessoaProvider from './context/PessoaContext';
 import Menu from './components/Menu';
 import Home from './pages/Home';
 import Produto from './pages/Produto';
@@ -16,8 +16,8 @@ function App() {
     <>
       <h1>Prática 16</h1>
 
-      <ProdutoProvider>
-        <PessoaProvider>
+      <AuthProvider>
+        <ProdutoProvider>
           <BrowserRouter>
             <Menu />
 
@@ -30,8 +30,8 @@ function App() {
               <Route path="/login" element={<Login />} />
             </Routes>
           </BrowserRouter>
-        </PessoaProvider>
-      </ProdutoProvider>
+        </ProdutoProvider>
+      </AuthProvider>
     </>
   )
 }

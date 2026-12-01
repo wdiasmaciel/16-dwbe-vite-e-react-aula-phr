@@ -1,32 +1,34 @@
 import { useContext } from "react";
+import { AuthContext } from "../context/AuthContext";
+
 import { useNavigate } from "react-router-dom";
-import { PessoaContext } from "../context/PessoaContext";
 import "../styles/estilo.css";
 
 export default function Login() {
-    const { pessoa, setPessoa } = useContext(PessoaContext);
+    const { usuario, setUsuario } = useContext(AuthContext);
     const navigate = useNavigate();
 
     function entrar(event) {
         event.preventDefault();
 
         const dados = new FormData(event.currentTarget);
-        setPessoa({
+        setUsuario({
             nome: dados.get("nome").trim(),
             email: dados.get("email").trim(),
         });
+
         navigate("/pessoas");
     }
 
     function sair() {
-        setPessoa(null);
+        setUsuario(null);
     }
 
-    if (pessoa) {
+    if (usuario) {
         return (
             <main>
                 <h1>Você está conectado</h1>
-                <p>{pessoa.nome} ({pessoa.email})</p>
+                <p>{usuario.nome} ({usuario.email})</p>
                 <button className="formulario-produto-botao" type="button" onClick={sair}>
                     Sair
                 </button>
@@ -37,7 +39,6 @@ export default function Login() {
     return (
         <main>
             <h1>Página de Login</h1>
-            <p>Login demonstrativo: os dados não são enviados a um servidor.</p>
 
             <form className="formulario-produto" onSubmit={entrar}>
                 <label>

@@ -1,16 +1,16 @@
 import { useContext } from "react";
-import { PessoaContext } from "../context/PessoaContext";
+import { AuthContext } from "../context/AuthContext";
 
 export default function Pessoa() {
-    const { pessoa } = useContext(PessoaContext);
+    const { usuario } = useContext(AuthContext);
 
     return (
         <main>
             <h1>Página de Pessoas</h1>
-            {pessoa ? (
+            {usuario ? (
                 <section>
-                    <p>Nome: {pessoa.nome}</p>
-                    <p>E-mail: {pessoa.email}</p>
+                    <p>Nome: {usuario.nome}</p>
+                    <p>E-mail: {usuario.email}</p>
                 </section>
             ) : (
                 <p>Nenhuma pessoa está logada.</p>
