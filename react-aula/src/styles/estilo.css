@@ -4,17 +4,6 @@
     align-items: center;
 }
 
-.card-pessoa {
-    width: 100%;
-    max-width: 43.75rem;
-    box-sizing: border-box;
-    background-color: #eee;
-    padding: 1rem;
-    margin-bottom: 1rem;
-    border: 0.0625rem solid #ccc;
-    border-radius: 0.5rem;
-}
-
 .produto-link {
     display: block;
     width: 100%;
