@@ -1,10 +1,19 @@
+import { useContext } from 'react';
 import { Link } from 'react-router-dom'
+import { PessoaContext } from '../context/PessoaContext';
 import '../App.css'
 
-export default function menu() {
+export default function Menu() {
+    const { pessoa } = useContext(PessoaContext);
+
     return (
 
         <nav>
+            {pessoa && (
+                <span className="usuario-logado">
+                    Pessoa logada: {pessoa.nome}
+                </span>
+            )}
 
             <Link className='botao' to="/">
                 Início

@@ -16,3 +16,10 @@
 .botao:hover {
   background-color: #535bf2;
 }
+
+.usuario-logado {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
