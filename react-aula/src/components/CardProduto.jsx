@@ -2,18 +2,18 @@ import '../styles/estilo.css';
 
 export default function CardProduto({ nome, preco, descricao, categoria, imagem }) {
     return (
-        <article className="card-produto">
+        <article className="card">
             <img
-                className="card-produto-imagem"
+                className="card-imagem"
                 src={imagem}
                 alt={nome}
             />
 
-            <div className="card-produto-conteudo">
-                <span className="card-produto-categoria">{categoria}</span>
+            <div className="card-conteudo">
+                <span className="card-etiqueta">{categoria}</span>
                 <h3>{nome}</h3>
-                <p className="card-produto-descricao">{descricao}</p>
-                <strong className="card-produto-preco">
+                <p className="card-texto">{descricao}</p>
+                <strong className="card-valor">
                     R$ {Number(preco).toFixed(2)}
                 </strong>
             </div>

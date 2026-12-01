@@ -17,7 +17,7 @@ export default function Produto() {
                 {
                     produtos.map(produto => (
                         <Link
-                            className="produto-link"
+                            className="card-link"
                             key={produto.id}
                             to={`/produtos/${produto.id}`}
                         >

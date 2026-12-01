@@ -4,7 +4,7 @@
     align-items: center;
 }
 
-.produto-link {
+.card-link {
     display: block;
     width: 100%;
     max-width: 43.75rem;
@@ -12,7 +12,7 @@
     text-decoration: none;
 }
 
-.card-produto {
+.card {
     display: flex;
     gap: 1.5rem;
     width: 100%;
@@ -24,34 +24,34 @@
     border-radius: 0.5rem;
 }
 
-.card-produto-imagem {
+.card-imagem {
     width: 11.25rem;
     height: 11.25rem;
     object-fit: contain;
 }
 
-.card-produto-conteudo {
+.card-conteudo {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
 }
 
-.card-produto-categoria {
+.card-etiqueta {
     color: #646cff;
     text-transform: capitalize;
 }
 
-.card-produto-descricao {
+.card-texto {
     text-align: left;
 }
 
-.card-produto-preco {
+.card-valor {
     color: #008000;
     font-size: 1.2rem;
     margin-top: auto;
 }
 
-.formulario-produto {
+.formulario {
   display: grid;
   gap: 1rem;
   width: min(100%, 40rem);
@@ -62,14 +62,14 @@
   border-radius: 0.5rem;
 }
 
-.formulario-produto label {
+.formulario label {
   display: grid;
   gap: 0.4rem;
   font-weight: 600;
 }
 
-.formulario-produto input,
-.formulario-produto textarea {
+.formulario input,
+.formulario textarea {
   width: 100%;
   box-sizing: border-box;
   padding: 0.7rem;
@@ -78,12 +78,12 @@
   font: inherit;
 }
 
-.formulario-produto textarea {
+.formulario textarea {
   min-height: 7rem;
   resize: vertical;
 }
 
-.formulario-produto-botao {
+.formulario-botao {
   justify-self: start;
   padding: 0.7rem 1rem;
   border: 0;
@@ -95,6 +95,6 @@
   cursor: pointer;
 }
 
-.formulario-produto-botao:hover {
+.formulario-botao:hover {
   background-color: #535bf2;
 }

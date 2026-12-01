@@ -8,9 +8,9 @@ export default function Pessoa() {
         <main>
             <h1>Página de Pessoas</h1>
             {usuario ? (
-                <section>
-                    <p>Nome: {usuario.nome}</p>
-                    <p>E-mail: {usuario.email}</p>
+                <section className="card card-conteudo">
+                    <p className="card-texto">Nome: {usuario.nome}</p>
+                    <p className="card-texto">E-mail: {usuario.email}</p>
                 </section>
             ) : (
                 <p>Nenhuma pessoa está logada.</p>

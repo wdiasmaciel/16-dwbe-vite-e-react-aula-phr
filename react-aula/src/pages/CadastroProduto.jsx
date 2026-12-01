@@ -45,7 +45,7 @@ export default function CadastroProduto() {
         <main>
             <h1>Cadastrar produto</h1>
 
-            <form className="formulario-produto" onSubmit={cadastrarProduto}>
+            <form className="formulario" onSubmit={cadastrarProduto}>
                 <label>
                     Nome
                     <input name="nome" type="text" required />
@@ -71,7 +71,7 @@ export default function CadastroProduto() {
                     <input name="imagem" type="text" required />
                 </label>
 
-                <button className="formulario-produto-botao" type="submit">
+                <button className="formulario-botao" type="submit">
                     Cadastrar produto
                 </button>
             </form>

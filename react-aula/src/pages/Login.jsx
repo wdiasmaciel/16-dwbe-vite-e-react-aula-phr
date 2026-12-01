@@ -29,7 +29,7 @@ export default function Login() {
             <main>
                 <h1>Você está conectado</h1>
                 <p>{usuario.nome} ({usuario.email})</p>
-                <button className="formulario-produto-botao" type="button" onClick={sair}>
+                <button className="formulario-botao" type="button" onClick={sair}>
                     Sair
                 </button>
             </main>
@@ -40,7 +40,7 @@ export default function Login() {
         <main>
             <h1>Página de Login</h1>
 
-            <form className="formulario-produto" onSubmit={entrar}>
+            <form className="formulario" onSubmit={entrar}>
                 <label>
                     Nome
                     <input name="nome" type="text" autoComplete="name" required />
@@ -56,7 +56,7 @@ export default function Login() {
                     <input name="senha" type="password" autoComplete="current-password" required />
                 </label>
 
-                <button className="formulario-produto-botao" type="submit">
+                <button className="formulario-botao" type="submit">
                     Entrar
                 </button>
             </form>
