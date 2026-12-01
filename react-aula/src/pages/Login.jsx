@@ -6,12 +6,14 @@ import "../styles/estilo.css";
 
 export default function Login() {
     const { usuario, setUsuario } = useContext(AuthContext);
+
     const navigate = useNavigate();
 
     function entrar(event) {
         event.preventDefault();
 
         const dados = new FormData(event.currentTarget);
+        
         setUsuario({
             nome: dados.get("nome").trim(),
             email: dados.get("email").trim(),

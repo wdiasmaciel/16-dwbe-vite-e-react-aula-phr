@@ -5,7 +5,9 @@ import { Link, useParams } from 'react-router-dom';
 
 export default function DetalhesProduto() {
     const { produtos } = useContext(ProdutoContext);
+
     const { id } = useParams();
+    
     const produto = produtos.find(item => item.id === Number(id));
 
     if (!produto) {
